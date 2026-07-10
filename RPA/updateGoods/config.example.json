@@ -1,0 +1,8 @@
+{
+  "TenantId": "00000000-0000-0000-0000-000000000000",
+  "ClientId": "00000000-0000-0000-0000-000000000000",
+  "ClientSecretEnvVarName": "SP_UPDATEGOODS_CLIENT_SECRET",
+  "ShareUrl": "https://mwj001-my.sharepoint.com/:x:/r/personal/asago00_mwj001_onmicrosoft_com/_layouts/15/Doc.aspx?sourcedoc=%7Be3263db9-cc38-4ba6-b442-b5c7e873794b%7D&action=default&CID=d13bd244-3b6b-4c0e-a4b7-0f2166a60197&_SRM=0%3AG%3A88",
+  "DestinationDirectory": "\\\\192.168.7.27\\share1\\RPA\\updateGoods\\update",
+  "DestinationFileNameBase": "1515"
+}
